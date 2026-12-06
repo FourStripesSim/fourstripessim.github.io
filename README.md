@@ -17,6 +17,7 @@ Open it on GitHub, press the pencil icon, fill in what you have and commit:
 
 - `discord`: your Discord invite link. Every "Join the beta" button goes there. Until it's set, they go to the support page.
 - `email`: your support email. Shown on the support, privacy and refund pages once it's set.
+- `buy` and `price`: your shop link (the SimMarket product page) and the price, e.g. `'£15'`. Fill them in the day early access goes on sale: every "Join the beta" button becomes "Buy early access, £15", and the beta section and FAQ switch to early access. Leave them empty until then.
 - `video`: the YouTube ID of your clip. Adds a "Watch a check" section to the home page.
 
 ## If the address is different

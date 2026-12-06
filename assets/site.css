@@ -376,3 +376,6 @@ section[id], h2[id] { scroll-margin-top: 76px; }
 .doors text { font-size: 14px; }
 .doors text.name { font-size: 15.5px; }
 @media (max-width: 560px) { .game-see b { font-size: 0.95rem; } }
+
+/* v3: anything switched off by config.js stays off, whatever its display */
+[hidden] { display: none !important; }

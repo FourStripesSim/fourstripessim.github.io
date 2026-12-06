@@ -20,9 +20,9 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/fira-sans-regular.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=2">
-<script src="assets/config.js?v=2" defer></script>
-<script src="assets/site.js?v=2" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=3">
+<script src="assets/config.js?v=3" defer></script>
+<script src="assets/site.js?v=3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,7 +36,8 @@
       <a href="index.html#faq">FAQ</a>
       <a href="support.html">Support</a>
     </nav>
-    <a class="btn small" href="support.html#beta" data-discord>Join the beta</a>
+    <a class="btn small" href="support.html#beta" data-discord data-if-no-buy>Join the beta</a>
+    <a class="btn small" href="#" data-buy data-if-buy hidden>Buy early access</a>
   </div>
 </header>
 <main id="main">
@@ -47,10 +48,12 @@
       <h1>An examiner in your jump seat.</h1>
       <p class="lede">Four Stripes runs checkrides on the iFly 737 MAX in Microsoft Flight Simulator. Fly your own sector from gate to gate while he watches every call, fails whatever he likes and debriefs you at the gate.</p>
       <div class="actions">
-        <a class="btn" href="support.html#beta" data-discord>Join the beta</a>
+        <a class="btn" href="support.html#beta" data-discord data-if-no-buy>Join the beta</a>
+        <a class="btn" href="#" data-buy data-if-buy hidden>Buy early access<span data-price-tag></span></a>
         <a class="btn ghost" href="#first-officer">Try to catch the FO</a>
       </div>
-      <p class="status">Open beta now. Launching early 2027.</p>
+      <p class="status" data-if-no-buy>Open beta now. Launching early 2027.</p>
+      <p class="status" data-if-buy hidden>Early access now. The finished version is included when it&rsquo;s released.</p>
       <ul class="proof">
         <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5 6 12 13.5 4"/></svg>iFly 737 MAX 8 and 8-200</li>
         <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5 6 12 13.5 4"/></svg>MSFS 2020 and 2024</li>
@@ -191,10 +194,15 @@
 
 <section class="section navy beta with-photo" id="beta">
   <div class="wrap">
-    <div class="beta-copy">
+    <div class="beta-copy" data-if-no-buy>
       <h2>The beta is open</h2>
       <p>Fly it, try to break it and tell us what&rsquo;s wrong. Testers shape what ships in early 2027.</p>
       <a class="btn" href="support.html#beta" data-discord>Join the beta</a>
+    </div>
+    <div class="beta-copy" data-if-buy hidden>
+      <h2>Early access is open</h2>
+      <p>Fly it now and get every update, then the finished version when it lands, at no extra cost. Found a bug? Tell us and it gets fixed.</p>
+      <a class="btn" href="#" data-buy>Buy early access<span data-price-tag></span></a>
     </div>
     <div class="beta-photo" role="img" aria-label="A 737 MAX on approach against a golden evening sky"></div>
   </div>
@@ -204,7 +212,9 @@
   <div class="wrap">
     <h2>Questions</h2>
     <div class="faq">
-      <details><summary>Is the beta free?</summary><p>Yes. Beta testers fly it free and help shape it. The price will be announced before launch in early 2027.</p></details>
+      <details data-if-no-buy><summary>Is the beta free?</summary><p>Yes. Beta testers fly it free and help shape it. The price will be announced before launch in early 2027.</p></details>
+      <details data-if-buy hidden><summary>What does early access get me?</summary><p>Four Stripes as it is now, every update as it comes, and the finished version when it&rsquo;s released, at no extra cost. Your licence key comes with your order.</p></details>
+      <details data-if-buy hidden><summary>I was a beta tester. Do I need to buy it?</summary><p>No. Your beta key keeps working, and you get the updates like everyone else. Thanks for your help.</p></details>
       <details><summary>Does it work with other aircraft?</summary><p>Not yet. Four Stripes is built around the iFly 737 MAX 8 and reads its systems directly, which is how it knows exactly what you did and when. More aircraft are planned.</p></details>
       <details><summary>Do I need SimBrief or VATSIM?</summary><p>No. Four Stripes can plan the flight for you, and VATSIM is optional. If you use SimBrief, it picks up your latest plan.</p></details>
       <details><summary>What does it do to my aircraft?</summary><p>During a check it can fail systems through the iFly&rsquo;s tablet and reposition you, the way a sim examiner would, and it clears those failures afterwards. It doesn&rsquo;t change your iFly installation. Save anything in the sim you care about before you start a check.</p></details>

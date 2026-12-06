@@ -34,6 +34,22 @@
     el.hidden = !!(email || discord);
   });
 
+  // Early access: once there's a shop link, "Buy early access" replaces "Join the beta"
+  var buy = String(cfg.buy || '').trim();
+  var price = String(cfg.price || '').trim();
+  if (!/^https:\/\//.test(buy)) buy = '';
+  document.querySelectorAll('[data-buy]').forEach(function (a) {
+    if (buy) { a.href = buy; a.rel = 'noopener'; }
+  });
+  // the price joins the button's own words ("Buy early access, £15"), so the button's spacing can't split them
+  document.querySelectorAll('[data-price-tag]').forEach(function (el) {
+    var words = el.previousSibling;
+    if (price && words && words.nodeType === 3) words.textContent = words.textContent.replace(/\s+$/, '') + ', ' + price;
+    el.remove();
+  });
+  document.querySelectorAll('[data-if-buy]').forEach(function (el) { el.hidden = !buy; });
+  document.querySelectorAll('[data-if-no-buy]').forEach(function (el) { el.hidden = !!buy; });
+
   // The clip: nothing loads from YouTube until the visitor presses play
   var section = document.querySelector('[data-video-section]');
   if (section && /^[\w-]{6,20}$/.test(video)) {
@@ -233,7 +249,9 @@
       '</div></div>';
     var cfg = window.FOUR_STRIPES || {};
     var a = box.querySelector('[data-discord]');
-    if (cfg.discord) { a.href = cfg.discord; a.rel = 'noopener'; }
+    var shop = /^https:\/\//.test(String(cfg.buy || '').trim()) ? String(cfg.buy).trim() : '';
+    if (shop) { a.href = shop; a.rel = 'noopener'; a.textContent = 'Fly the real thing' + (cfg.price ? ', ' + cfg.price : ''); }
+    else if (cfg.discord) { a.href = cfg.discord; a.rel = 'noopener'; }
     box.querySelector('[data-again]').addEventListener('click', function () { at = 0; results = []; show(); });
   }
 

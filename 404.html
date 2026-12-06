@@ -20,9 +20,9 @@
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/fira-sans-regular.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=2">
-<script src="/assets/config.js?v=2" defer></script>
-<script src="/assets/site.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/site.css?v=3">
+<script src="/assets/config.js?v=3" defer></script>
+<script src="/assets/site.js?v=3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,7 +36,8 @@
       <a href="/index.html#faq">FAQ</a>
       <a href="/support.html">Support</a>
     </nav>
-    <a class="btn small" href="/support.html#beta" data-discord>Join the beta</a>
+    <a class="btn small" href="/support.html#beta" data-discord data-if-no-buy>Join the beta</a>
+    <a class="btn small" href="#" data-buy data-if-buy hidden>Buy early access</a>
   </div>
 </header>
 <main id="main">
