@@ -17,5 +17,5 @@ window.FOUR_STRIPES = {
   // it goes live, and the price, e.g. '£15'. Every "Join the beta" button becomes "Buy early
   // access, £15" and the beta section becomes the early access one. Leave both empty until then.
   buy: '',
-  price: ''
+  price: '£15.00'
 };
