@@ -4,7 +4,7 @@
 window.FOUR_STRIPES = {
   // Your Discord invite link, e.g. 'https://discord.gg/abc123'.
   // Every "Join the beta" button goes here. Until it's set, they go to the support page.
-  discord: '',
+  discord: 'https://discord.gg/xNsQksq7s',
 
   // Your support email, e.g. 'fourstripessim@gmail.com'.
   // Shown on the support, privacy and refunds pages. Hidden until it's set.
