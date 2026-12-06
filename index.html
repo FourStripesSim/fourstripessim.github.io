@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four Stripes: checkrides for the iFly 737 MAX</title>
+<meta name="description" content="An examiner in your jump seat. Line checks, OPCs and LPCs for the iFly 737 MAX in Microsoft Flight Simulator, with a first officer who makes real mistakes. Open beta now.">
+<link rel="canonical" href="https://fourstripessim.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Four Stripes">
+<meta property="og:title" content="Four Stripes: checkrides for the iFly 737 MAX">
+<meta property="og:description" content="An examiner in your jump seat. Line checks, OPCs and LPCs for the iFly 737 MAX in Microsoft Flight Simulator, with a first officer who makes real mistakes. Open beta now.">
+<meta property="og:url" content="https://fourstripessim.github.io/">
+<meta property="og:image" content="https://fourstripessim.github.io/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16223A">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/fira-sans-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/config.js" defer></script>
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Four Stripes home"><svg viewBox="0 0 28 20" aria-hidden="true" focusable="false"><path d="M2 18 L8 2 M9 18 L15 2 M16 18 L22 2 M23 18 L27 7" fill="none" stroke="#5BC8EA" stroke-width="3" stroke-linecap="round"/></svg><span>Four Stripes</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#first-officer">First officer</a>
+      <a href="index.html#aircraft">Aircraft</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <a class="btn small" href="support.html#beta" data-discord>Join the beta</a>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>An examiner in your jump seat.</h1>
+      <p class="lede">Four Stripes runs checkrides on the iFly 737 MAX in Microsoft Flight Simulator. Fly your own sector from gate to gate while he watches every call, fails whatever he likes and debriefs you at the gate.</p>
+      <div class="actions">
+        <a class="btn" href="support.html#beta" data-discord>Join the beta</a>
+        <a class="btn ghost" href="#how">How a check works</a>
+      </div>
+      <p class="status">Open beta now. Launching early 2027.</p>
+    </div>
+
+    <figure class="form" aria-label="An example line check report">
+      <div class="epaulette" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="form-head"><span class="form-title">Line check report</span><span class="form-ref">Page 1 of 1</span></div>
+      <div class="fields">
+        <div class="field"><span>Candidate</span><span class="typed">You</span></div>
+        <div class="field"><span>Aircraft</span><span class="typed">B737-8, 189 seats</span></div>
+        <div class="field"><span>Sector</span><span class="typed">EGKK to LEPA</span></div>
+        <div class="field"><span>Tech log</span><span class="typed">A/T inop (MEL)</span></div>
+      </div>
+      <table class="items">
+        <thead><tr><th scope="col">Item</th><th scope="col">Examiner&rsquo;s notes</th><th scope="col"><span class="visually-hidden">Result</span></th></tr></thead>
+        <tbody>
+          <tr><td>Brief and paperwork</td><td><span class="typed">Clear. Covered the deferred A/T.</span></td><td class="mark"><svg class="pen" viewBox="0 0 26 22" role="img" aria-label="Correct"><path d="M3 12.5 C6 14 8 16.5 9.5 19.5 C12.5 12 17 6 23.5 2.5"/></svg></td></tr>
+          <tr><td>Takeoff data cross-check</td><td><span class="typed">FO read V1 134. Challenged: 140.</span></td><td class="mark"><svg class="pen" viewBox="0 0 26 22" role="img" aria-label="Correct"><path d="M3 12.5 C6 14 8 16.5 9.5 19.5 C12.5 12 17 6 23.5 2.5"/></svg></td></tr>
+          <tr class="missed"><td>Fuel check</td><td><span class="typed">FO&rsquo;s 7.9 t unchallenged. Actual 6.9 t.</span></td><td class="mark"><svg class="pen" viewBox="0 0 26 22" role="img" aria-label="Missed"><path d="M5 4 C10 9 15 14 21 19.5 M20.5 3.5 C15 8.5 10.5 13 4.5 19"/></svg></td></tr>
+          <tr><td>Altimeter setting</td><td><span class="typed">QNH set at transition.</span></td><td class="mark"><svg class="pen" viewBox="0 0 26 22" role="img" aria-label="Correct"><path d="M3 12.5 C6 14 8 16.5 9.5 19.5 C12.5 12 17 6 23.5 2.5"/></svg></td></tr>
+          <tr><td>Approach and landing</td><td><span class="typed">Stable by 1,000 ft. 140 fpm.</span></td><td class="mark"><svg class="pen" viewBox="0 0 26 22" role="img" aria-label="Correct"><path d="M3 12.5 C6 14 8 16.5 9.5 19.5 C12.5 12 17 6 23.5 2.5"/></svg></td></tr>
+        </tbody>
+      </table>
+      <div class="remarks"><span>Remarks</span><span class="typed">Sharp on the V1. In the cruise, read the fuel yourself. Don&rsquo;t take the FO&rsquo;s word for it.</span></div>
+      <div class="sign"><span>Debrief items<b>1</b></span><span>Examiner<b>Four Stripes</b></span></div>
+    </figure>
+  </div>
+</section>
+
+<section class="section white" id="how">
+  <div class="wrap">
+    <h2>Run like a real line check</h2>
+    <p class="intro">Pick a sector, or let Four Stripes plan one. Then it&rsquo;s you, the iFly and an examiner who doesn&rsquo;t miss much.</p>
+    <ol class="steps">
+      <li><h3>The brief</h3><p>He briefs the sector and hands you the paperwork: the plan, the fuel, METARs and TAFs, NOTAMs and the tech log, deferred defects included. Then you brief him.</p></li>
+      <li><h3>The preparation</h3><p>Walk round the aircraft, where something&rsquo;s always wrong, then take it from cold and dark to ready for start. Every switch is checked through the iFly itself.</p></li>
+      <li><h3>The sector</h3><p>Fly your SimBrief plan, or one Four Stripes makes for you. You run the checklists with your first officer, and failures arrive unannounced.</p></li>
+      <li><h3>The debrief</h3><p>At the gate he talks you through it: what went well, every finding, your approach against the stable gates and a timeline of the whole check.</p></li>
+    </ol>
+    <figure class="shot">
+      <a href="assets/img/debrief.webp"><img src="assets/img/debrief.webp" width="1088" height="810" loading="lazy"
+           alt="The Four Stripes debrief for a licence proficiency check at Gatwick: a pass, the examiner's remarks, and eight exercises each graded out of five.">
+      <figcaption>A debrief from the beta: a licence proficiency check at Gatwick, every exercise graded out of five.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section video" id="watch" data-video-section hidden>
+  <div class="wrap">
+    <h2>Watch a check</h2>
+    <div class="video-frame">
+      <button type="button" aria-label="Play the video. This loads it from YouTube.">
+        <span><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l16 9-16 9z"/></svg></span>
+        Play the video<small>Plays from YouTube when you press play</small></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="section navy" id="first-officer">
+  <div class="wrap fo">
+    <div>
+      <h2>Your first officer will slip up. Catch him.</h2>
+      <p class="intro">He&rsquo;s new to the line. Somewhere in the flight he&rsquo;ll make the kind of mistake real crews make, and you&rsquo;re graded on whether you notice.</p>
+      <ul class="slips">
+        <li><span class="when">Before takeoff</span><q>Takeoff data, my side: flaps 5, V1 134, VR 142, V2 148.</q><span class="wrong">V1 is six knots low.</span></li>
+        <li><span class="when">In the cruise</span><q>Fuel check: 7.9 tonnes on board. All good.</q><span class="wrong">That&rsquo;s a tonne more than you&rsquo;ve got.</span></li>
+        <li><span class="when">At transition</span><q>Transition level. QNH 1016 hPa set my side.</q><span class="wrong">The QNH is 1011.</span></li>
+        <li><span class="when">On the approach</span><q>Speed checks. Flaps 15.</q><span class="wrong">You&rsquo;re at 212 knots, above the flaps 15 limit.</span></li>
+      </ul>
+    </div>
+    <div class="fo-side">
+      <p>Challenge him with one button, or press <span class="keys">Ctrl</span> + <span class="keys">Alt</span> + <span class="keys">C</span> without leaving the sim. Catch it and it counts in your favour. Miss it and it&rsquo;s on your debrief.</p>
+      <p>Challenge him when he&rsquo;s right and he&rsquo;ll tell you so. Challenge everything and the examiner notices that too.</p>
+      <p>Switch the slips off, keep them occasional or have all four on every check.</p>
+      <figure class="shot">
+        <img src="assets/img/first-officer.webp" width="640" height="406" loading="lazy"
+             alt="Four Stripes in the cruise from Gatwick to Palma. The first officer says: Good catch, it's 6.9 tonnes. I read the wrong line.">
+        <figcaption>Mid-check in the cruise: caught.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="inside">
+  <div class="wrap">
+    <h2>More than a line check</h2>
+    <p class="intro">Everything a type-rated pilot is checked on, for one aircraft, done properly.</p>
+    <dl class="features">
+      <div><dt>Line Check</dt><dd>A full sector from gate to gate on your own flight plan, with the brief, the paperwork, unannounced failures and a debrief at the gate.</dd></div>
+      <div><dt>Sim Check</dt><dd>Your OPC and LPC. The examiner repositions you for each exercise: the engine failures, a 2D approach, and abnormals in rotation, from an emergency descent to windshear.</dd></div>
+      <div><dt>Rejected Takeoff and V1 Cut</dt><dd>Quick checks: one takeoff and one hidden event. Reject or continue, or fly the engine-out climb, clean up and secure it.</dd></div>
+      <div><dt>Approach Practice</dt><dd>Put on final near you, frozen while you set up, with any of 51 failures and events. Every approach is reviewed the way an airline&rsquo;s flight data team would.</dd></div>
+      <div><dt>Walkaround and preparation</dt><dd>Twelve areas round the aircraft, on foot in MSFS 2024, then cold and dark to ready for start, watched through the iFly&rsquo;s own switches.</dd></div>
+      <div><dt>Checklists and the QRH</dt><dd>Normal checklists read by your first officer and answered out loud or with the keyboard. When something fails, do the memory items and find the right checklist.</dd></div>
+      <div><dt>Voices</dt><dd>The examiner, your first officer and the purser all speak. Answer the examiner out loud if you like: your voice is recognised on your PC and never leaves it.</dd></div>
+      <div><dt>Ground school</dt><dd>Type Rating and Command Technical exams from a bank of 204 questions on the MAX, with untimed practice and study notes.</dd></div>
+      <div><dt>Career</dt><dd>Five ranks from cadet to captain, over months rather than evenings, with recurrent checks to stay current.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section white" id="aircraft">
+  <div class="wrap two">
+    <div>
+      <h2>Every MAX the iFly comes as</h2>
+      <p class="intro">Four Stripes reads which one you&rsquo;re flying and checks your load against its cabin.</p>
+      <div class="table-scroll">
+        <table class="variants">
+          <thead><tr><th scope="col">Aircraft</th><th scope="col">Cabin</th><th scope="col" class="num">Seats</th><th scope="col" class="num">Cabin crew</th></tr></thead>
+          <tbody>
+            <tr><td>737-8</td><td>Two classes, 16 premium seats</td><td class="num">166</td><td class="num">4</td></tr>
+            <tr><td>737-8</td><td>One class</td><td class="num">178</td><td class="num">4</td></tr>
+            <tr><td>737-8</td><td>One class</td><td class="num">189</td><td class="num">4</td></tr>
+            <tr><td>737-8200</td><td>One class, with extra mid exit doors, as flown by Ryanair</td><td class="num">197</td><td class="num">4</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">The 8-200&rsquo;s mid exits are on its walkaround too.</p>
+    </div>
+    <div>
+      <h2>What you need</h2>
+      <ul class="needs">
+        <li>A Windows 10 or 11 PC</li>
+        <li>Microsoft Flight Simulator 2020 or 2024</li>
+        <li>The iFly 737 MAX 8, bought separately from Flight1<span class="opt">Its MSFS 2024 version is still marked experimental by iFly.</span></li>
+        <li>An internet connection<span class="opt">For the live weather and your flight plan.</span></li>
+        <li>Optional: SimBrief, a microphone and VATSIM<span class="opt">Four Stripes can plan the flight for you, and you can answer with the keyboard or mouse.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section navy beta" id="beta">
+  <div class="wrap">
+    <div>
+      <h2>The beta is open</h2>
+      <p>Fly it, try to break it and tell us what&rsquo;s wrong. Four Stripes launches in early 2027.</p>
+    </div>
+    <a class="btn" href="support.html#beta" data-discord>Join the beta</a>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <div class="faq">
+      <details><summary>Is the beta free?</summary><p>Yes. Beta testers fly it free and help shape it. The price will be announced before launch in early 2027.</p></details>
+      <details><summary>Does it work with other aircraft?</summary><p>Not yet. Four Stripes is built around the iFly 737 MAX 8 and reads its systems directly, which is how it knows exactly what you did and when. More aircraft are planned.</p></details>
+      <details><summary>Do I need SimBrief or VATSIM?</summary><p>No. Four Stripes can plan the flight for you, and VATSIM is optional. If you use SimBrief, it picks up your latest plan.</p></details>
+      <details><summary>What does it do to my aircraft?</summary><p>During a check it can fail systems through the iFly&rsquo;s tablet and reposition you, the way a sim examiner would, and it clears those failures afterwards. It doesn&rsquo;t change your iFly installation. Save anything in the sim you care about before you start a check.</p></details>
+      <details><summary>Can I use it for real training?</summary><p>No. Four Stripes is for home flight simulation. It isn&rsquo;t approved by any aviation authority and doesn&rsquo;t count towards any real licence, rating or check.</p></details>
+      <details><summary>Is it made by iFly?</summary><p>No. Four Stripes is independent. It isn&rsquo;t affiliated with or endorsed by iFly, Flight One Software, Boeing or Microsoft.</p></details>
+      <details><summary>How many PCs can I use it on?</summary><p>One at a time. You can move your licence to another PC from Settings whenever you like.</p></details>
+      <details><summary>Where does my data go?</summary><p>Your flights, logbook and voice stay on your PC. Activating sends only your licence key, the version and a one-way code for your PC. <a href="privacy.html">Read the privacy policy</a>.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Four Stripes home"><svg viewBox="0 0 28 20" aria-hidden="true" focusable="false"><path d="M2 18 L8 2 M9 18 L15 2 M16 18 L22 2 M23 18 L27 7" fill="none" stroke="#5BC8EA" stroke-width="3" stroke-linecap="round"/></svg><span>Four Stripes</span></a>
+    <nav aria-label="Footer">
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="refunds.html">Refunds</a>
+    </nav>
+    <div class="legal">
+      <p>&copy; <span data-year>2026</span> James Williams, trading as Four Stripes, England.</p>
+      <p>Four Stripes is for home flight simulation only. It isn&rsquo;t approved by any aviation authority and must never be used for real-world flying or training.</p>
+      <p>Four Stripes isn&rsquo;t made, approved or endorsed by Boeing, iFly, Flight One Software, Microsoft, Navigraph, SimBrief or VATSIM. Their names are used only to say what Four Stripes works with.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
