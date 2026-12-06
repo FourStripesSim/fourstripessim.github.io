@@ -41,18 +41,24 @@
 </header>
 <main id="main">
 <section class="hero">
+  <div class="hero-photo" aria-hidden="true"></div>
   <div class="wrap">
     <div>
       <h1>An examiner in your jump seat.</h1>
       <p class="lede">Four Stripes runs checkrides on the iFly 737 MAX in Microsoft Flight Simulator. Fly your own sector from gate to gate while he watches every call, fails whatever he likes and debriefs you at the gate.</p>
       <div class="actions">
         <a class="btn" href="support.html#beta" data-discord>Join the beta</a>
-        <a class="btn ghost" href="#how">How a check works</a>
+        <a class="btn ghost" href="#first-officer">Try to catch the FO</a>
       </div>
       <p class="status">Open beta now. Launching early 2027.</p>
+      <ul class="proof">
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5 6 12 13.5 4"/></svg>iFly 737 MAX 8 and 8-200</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5 6 12 13.5 4"/></svg>MSFS 2020 and 2024</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5 6 12 13.5 4"/></svg>SimBrief optional</li>
+      </ul>
     </div>
 
-    <figure class="form" aria-label="An example line check report">
+    <figure class="form" data-animate aria-label="An example line check report">
       <div class="epaulette" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
       <div class="form-head"><span class="form-title">Line check report</span><span class="form-ref">Page 1 of 1</span></div>
       <div class="fields">
@@ -72,7 +78,8 @@
         </tbody>
       </table>
       <div class="remarks"><span>Remarks</span><span class="typed">Sharp on the V1. In the cruise, read the fuel yourself. Don&rsquo;t take the FO&rsquo;s word for it.</span></div>
-      <div class="sign"><span>Debrief items<b>1</b></span><span>Examiner<b>Four Stripes</b></span></div>
+      <div class="sign"><span>Debrief items<b class="typed">1</b></span><span>Examiner<b class="typed">Four Stripes</b></span></div>
+      <span class="stamp" aria-hidden="true">Debriefed</span>
     </figure>
   </div>
 </section>
@@ -82,16 +89,21 @@
     <h2>Run like a real line check</h2>
     <p class="intro">Pick a sector, or let Four Stripes plan one. Then it&rsquo;s you, the iFly and an examiner who doesn&rsquo;t miss much.</p>
     <ol class="steps">
-      <li><h3>The brief</h3><p>He briefs the sector and hands you the paperwork: the plan, the fuel, METARs and TAFs, NOTAMs and the tech log, deferred defects included. Then you brief him.</p></li>
-      <li><h3>The preparation</h3><p>Walk round the aircraft, where something&rsquo;s always wrong, then take it from cold and dark to ready for start. Every switch is checked through the iFly itself.</p></li>
-      <li><h3>The sector</h3><p>Fly your SimBrief plan, or one Four Stripes makes for you. You run the checklists with your first officer, and failures arrive unannounced.</p></li>
-      <li><h3>The debrief</h3><p>At the gate he talks you through it: what went well, every finding, your approach against the stable gates and a timeline of the whole check.</p></li>
+      <li><h3>The brief</h3><span class="when">At the gate</span><p>He briefs the sector and hands you the paperwork: the plan, the fuel, METARs and TAFs, NOTAMs and the tech log, deferred defects included. Then you brief him.</p></li>
+      <li><h3>The preparation</h3><span class="when">Cold and dark</span><p>Walk round the aircraft, where something&rsquo;s always wrong, then take it to ready for start. Every switch is checked through the iFly itself.</p></li>
+      <li><h3>The sector</h3><span class="when">Off blocks to on blocks</span><p>Fly your SimBrief plan, or one Four Stripes makes for you. You run the checklists with your first officer, and failures arrive unannounced.</p></li>
+      <li><h3>The debrief</h3><span class="when">Back on stand</span><p>He talks you through it: what went well, every finding, your approach against the stable gates and a timeline of the whole check.</p></li>
     </ol>
     <figure class="shot">
       <a href="assets/img/debrief.webp"><img src="assets/img/debrief.webp" width="1088" height="810" loading="lazy"
-           alt="The Four Stripes debrief for a licence proficiency check at Gatwick: a pass, the examiner's remarks, and eight exercises each graded out of five.">
-      <figcaption>A debrief from the beta: a licence proficiency check at Gatwick, every exercise graded out of five.</figcaption>
+           alt="The Four Stripes debrief for a licence proficiency check at Gatwick: a pass, the examiner's remarks, and eight exercises each graded out of five."></a>
+      <figcaption>A debrief from the beta: a licence proficiency check at Gatwick.</figcaption>
     </figure>
+    <ul class="shot-notes">
+      <li><b>Graded like the real thing</b>Every exercise from 1 to 5, with what happened in plain words.</li>
+      <li><b>The examiner&rsquo;s remarks</b>What went well and what to work on, spoken at the gate.</li>
+      <li><b>Your flight data</b>Every approach against the 3&deg; path and VREF, the way an airline&rsquo;s flight data team sees it.</li>
+    </ul>
   </div>
 </section>
 
@@ -109,25 +121,21 @@
 
 <section class="section navy" id="first-officer">
   <div class="wrap fo">
-    <div>
+    <div class="fo-copy">
       <h2>Your first officer will slip up. Catch him.</h2>
       <p class="intro">He&rsquo;s new to the line. Somewhere in the flight he&rsquo;ll make the kind of mistake real crews make, and you&rsquo;re graded on whether you notice.</p>
-      <ul class="slips">
+      <p>Challenge him with one button, or press <span class="keys">Ctrl</span> + <span class="keys">Alt</span> + <span class="keys">C</span> without leaving the sim. Catch it and it counts in your favour. Miss it and it&rsquo;s on your debrief.</p>
+      <p>Challenge him when he&rsquo;s right and he&rsquo;ll tell you so. Challenge everything and the examiner notices that too.</p>
+      <p>Switch the slips off, keep them occasional or have all four on every check.</p>
+    </div>
+    <div>
+      <div class="game" id="fo-game" hidden></div>
+      <ul class="slips fo-fallback">
         <li><span class="when">Before takeoff</span><q>Takeoff data, my side: flaps 5, V1 134, VR 142, V2 148.</q><span class="wrong">V1 is six knots low.</span></li>
         <li><span class="when">In the cruise</span><q>Fuel check: 7.9 tonnes on board. All good.</q><span class="wrong">That&rsquo;s a tonne more than you&rsquo;ve got.</span></li>
         <li><span class="when">At transition</span><q>Transition level. QNH 1016 hPa set my side.</q><span class="wrong">The QNH is 1011.</span></li>
         <li><span class="when">On the approach</span><q>Speed checks. Flaps 15.</q><span class="wrong">You&rsquo;re at 212 knots, above the flaps 15 limit.</span></li>
       </ul>
-    </div>
-    <div class="fo-side">
-      <p>Challenge him with one button, or press <span class="keys">Ctrl</span> + <span class="keys">Alt</span> + <span class="keys">C</span> without leaving the sim. Catch it and it counts in your favour. Miss it and it&rsquo;s on your debrief.</p>
-      <p>Challenge him when he&rsquo;s right and he&rsquo;ll tell you so. Challenge everything and the examiner notices that too.</p>
-      <p>Switch the slips off, keep them occasional or have all four on every check.</p>
-      <figure class="shot">
-        <img src="assets/img/first-officer.webp" width="640" height="406" loading="lazy"
-             alt="Four Stripes in the cruise from Gatwick to Palma. The first officer says: Good catch, it's 6.9 tonnes. I read the wrong line.">
-        <figcaption>Mid-check in the cruise: caught.</figcaption>
-      </figure>
     </div>
   </div>
 </section>
@@ -166,7 +174,7 @@
           </tbody>
         </table>
       </div>
-      <p class="note">The 8-200&rsquo;s mid exits are on its walkaround too.</p>
+      <figure class="doors"><svg viewBox="0 0 640 270" role="img" aria-label="Exit doors seen from above. The 737-8 has a main door at each end on both sides and two overwing exits each side. The 737-8200 adds an extra pair of exit doors just behind the wing."><polygon class="wing" points="250,53 330,53 374,20 352,20"/><polygon class="wing" points="250,87 330,87 374,120 352,120"/><polygon class="wing" points="548,58 580,58 600,36 588,36"/><polygon class="wing" points="548,82 580,82 600,104 588,104"/><path class="fus" d="M62,53 H590 Q608,53 610,70 Q608,87 590,87 H62 Q38,87 34,70 Q38,53 62,53 Z"/><rect class="door" x="72.0" y="51" width="12" height="4" rx="1"/><rect class="door" x="72.0" y="85" width="12" height="4" rx="1"/><rect class="door" x="550.0" y="51" width="12" height="4" rx="1"/><rect class="door" x="550.0" y="85" width="12" height="4" rx="1"/><rect class="door" x="276.5" y="51" width="9" height="4" rx="1"/><rect class="door" x="276.5" y="85" width="9" height="4" rx="1"/><rect class="door" x="294.5" y="51" width="9" height="4" rx="1"/><rect class="door" x="294.5" y="85" width="9" height="4" rx="1"/><text class="name" x="34" y="40">737-8</text><text x="34" y="110">Four doors, four overwing exits</text><polygon class="wing" points="250,183 330,183 374,150 352,150"/><polygon class="wing" points="250,217 330,217 374,250 352,250"/><polygon class="wing" points="548,188 580,188 600,166 588,166"/><polygon class="wing" points="548,212 580,212 600,234 588,234"/><path class="fus" d="M62,183 H590 Q608,183 610,200 Q608,217 590,217 H62 Q38,217 34,200 Q38,183 62,183 Z"/><rect class="door" x="72.0" y="181" width="12" height="4" rx="1"/><rect class="door" x="72.0" y="215" width="12" height="4" rx="1"/><rect class="door" x="550.0" y="181" width="12" height="4" rx="1"/><rect class="door" x="550.0" y="215" width="12" height="4" rx="1"/><rect class="door" x="276.5" y="181" width="9" height="4" rx="1"/><rect class="door" x="276.5" y="215" width="9" height="4" rx="1"/><rect class="door" x="294.5" y="181" width="9" height="4" rx="1"/><rect class="door" x="294.5" y="215" width="9" height="4" rx="1"/><rect class="door extra" x="355" y="180" width="10" height="6" rx="1"/><rect class="door extra" x="355" y="214" width="10" height="6" rx="1"/><text class="name" x="34" y="170">737-8200</text><text x="34" y="240">Plus a pair of mid exits behind the wing</text></svg><figcaption>Exits from above, nose on the left. <i></i>The 8-200&rsquo;s extra pair, which is on its walkaround too.</figcaption></figure>
     </div>
     <div>
       <h2>What you need</h2>
@@ -181,13 +189,14 @@
   </div>
 </section>
 
-<section class="section navy beta" id="beta">
+<section class="section navy beta with-photo" id="beta">
   <div class="wrap">
-    <div>
+    <div class="beta-copy">
       <h2>The beta is open</h2>
-      <p>Fly it, try to break it and tell us what&rsquo;s wrong. Four Stripes launches in early 2027.</p>
+      <p>Fly it, try to break it and tell us what&rsquo;s wrong. Testers shape what ships in early 2027.</p>
+      <a class="btn" href="support.html#beta" data-discord>Join the beta</a>
     </div>
-    <a class="btn" href="support.html#beta" data-discord>Join the beta</a>
+    <div class="beta-photo" role="img" aria-label="A 737 MAX on approach against a golden evening sky"></div>
   </div>
 </section>
 
@@ -222,6 +231,7 @@
       <p>&copy; <span data-year>2026</span> James Williams, trading as Four Stripes, England.</p>
       <p>Four Stripes is for home flight simulation only. It isn&rsquo;t approved by any aviation authority and must never be used for real-world flying or training.</p>
       <p>Four Stripes isn&rsquo;t made, approved or endorsed by Boeing, iFly, Flight One Software, Microsoft, Navigraph, SimBrief or VATSIM. Their names are used only to say what Four Stripes works with.</p>
+      <p class="credits">Photos by <a href="https://unsplash.com/photos/a-close-up-of-a-jet-engine-on-a-runway-A-xnGqIpKr8" rel="noopener">Daniel Shapiro</a> and <a href="https://unsplash.com/photos/a-large-jetliner-flying-through-a-cloudy-sky-TAxcGX8CUEw" rel="noopener">Shutr</a> on Unsplash.</p>
     </div>
   </div>
 </footer>
