@@ -6,7 +6,7 @@ window.FOUR_STRIPES = {
   // Every "Join the beta" button goes here. Until it's set, they go to the support page.
   discord: '',
 
-  // Your support email, e.g. 'support@fourstripes.com'.
+  // Your support email, e.g. 'fourstripessim@gmail.com'.
   // Shown on the support, privacy and refunds pages. Hidden until it's set.
   email: '',
 
