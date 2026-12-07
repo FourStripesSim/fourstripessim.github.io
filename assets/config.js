@@ -16,6 +16,6 @@ window.FOUR_STRIPES = {
   // Early access. Put the shop link here (your SimMarket product page, starting https://) the day
   // it goes live, and the price, e.g. '£15'. Every "Join the beta" button becomes "Buy early
   // access, £15" and the beta section becomes the early access one. Leave both empty until then.
-  buy: 'https://secure.simmarket.com/your-product-page.phtml',
+  buy: 'https://secure.simmarket.com/737-max-line-check-(early-access)-msfs2024.phtml',
   price: '£15.00'
 };
