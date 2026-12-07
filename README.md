@@ -15,7 +15,7 @@ Plain HTML. No build step, no tracking, no cookies. Fonts are served from the si
 
 Open it on GitHub, press the pencil icon, fill in what you have and commit:
 
-- `discord`: your Discord invite link. Every "Join the beta" button goes there. Until it's set, they go to the support page.
+- `discord`: your Discord invite link. Every "Join the beta" button goes there, and so does the app's **Ask on Discord** button (through `discord.html`), so a new invite never needs a new app release. Until it's set, they go to the support page.
 - `email`: your support email. Shown on the support, privacy and refund pages once it's set.
 - `buy` and `price`: your shop link (the SimMarket product page) and the price, e.g. `'£15'`. Fill them in the day early access goes on sale: every "Join the beta" button becomes "Buy early access, £15", and the beta section and FAQ switch to early access. Leave them empty until then.
 - `video`: the YouTube ID of your clip. Adds a "Watch a check" section to the home page.
@@ -35,7 +35,10 @@ The pages say `https://fourstripessim.github.io` in a few places that help searc
 
 - `index.html`: the home page
 - `support.html`, `privacy.html`, `terms.html`, `refunds.html`: the pages Paddle and the stores ask for
+- `changes.html`: what's new in each version. Don't edit its list by hand: add the version to the app's `src/core/changes.js`, then run `node scripts/changes-page.js "C:\path\to\this\folder"` in the app's folder. It rewrites the list between the `changes:start` and `changes:end` markers, and nothing else.
+- `discord.html`: sends the app's **Ask on Discord** button on to the invite in `config.js`. It's kept out of search results.
 - `404.html`: shown for any address that doesn't exist
 - `assets/site.css`, `assets/site.js`, `assets/config.js`: the styles, the links, your settings
-- `assets/img/`: two screenshots from the app and `og.png`, the picture shown when someone shares the link
+- `assets/img/`: the photos, two screenshots from the app and `og.png`, the picture shown when someone shares the link
+- `assets/img/screens/`: the gallery on the home page, the seven store screenshots in three sizes (`-400` for the thumbnails, `-960` and `-1600` for the big one). To swap one, keep its name and make all three sizes.
 - `assets/fonts/`: Fira Sans (SIL Open Font Licence) and TeX Gyre Cursor (GUST Font Licence), with their licences

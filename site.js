@@ -65,6 +65,13 @@
     });
   }
 
+  // discord.html: straight on to the invite (the app's "Ask on Discord" button comes here, so a new
+  // invite in config.js needs no new release of the app)
+  if (document.body && document.body.hasAttribute('data-go-discord')) {
+    if (/^https:\/\//.test(discord)) window.location.replace(discord);
+    else document.querySelectorAll('[data-if-no-discord]').forEach(function (el) { el.hidden = false; });
+  }
+
   // The year in the footer
   document.querySelectorAll('[data-year]').forEach(function (el) {
     el.textContent = new Date().getFullYear();
@@ -258,4 +265,50 @@
   if (fallback) fallback.hidden = true;
   box.hidden = false;
   show();
+})();
+
+// ------------------------------------------------------------------
+// The screenshot gallery: a thumbnail, the arrows or the arrow keys change the big one.
+// Without JS every thumbnail is a link to the full-size screen.
+(function () {
+  var g = document.querySelector('.gallery');
+  if (!g) return;
+  var links = Array.prototype.slice.call(g.querySelectorAll('.g-thumbs a'));
+  var main = g.querySelector('.g-main');
+  var img = main.querySelector('img');
+  var count = g.querySelector('.g-count');
+  var cap = g.querySelector('.g-cap');
+  var at = 0;
+
+  function go(i, focusThumb) {
+    at = (i + links.length) % links.length;
+    var a = links[at];
+    var full = a.getAttribute('href');
+    var mid = a.getAttribute('data-mid');
+    img.srcset = mid + ' 960w, ' + full + ' 1600w';
+    img.src = mid;
+    img.alt = a.getAttribute('data-alt');
+    main.href = full;
+    count.textContent = (at + 1) + ' of ' + links.length;
+    cap.textContent = a.getAttribute('data-cap');
+    links.forEach(function (l, k) { if (k === at) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current'); });
+    if (focusThumb) a.focus({ preventScroll: true });
+    if (a.scrollIntoView && window.matchMedia('(max-width: 860px)').matches) a.parentNode.parentNode.scrollTo({ left: a.parentNode.offsetLeft - 20, behavior: 'smooth' });
+    // the next one's ready before it's asked for
+    var next = new Image();
+    next.src = links[(at + 1) % links.length].getAttribute('data-mid');
+  }
+
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); go(i); });
+  });
+  g.querySelectorAll('.g-step').forEach(function (b) {
+    b.hidden = false;
+    b.addEventListener('click', function () { go(at + (b.classList.contains('g-next') ? 1 : -1)); });
+  });
+  g.addEventListener('keydown', function (e) {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    e.preventDefault();
+    go(at + (e.key === 'ArrowRight' ? 1 : -1), !!(e.target.closest && e.target.closest('.g-thumbs')));
+  });
 })();
