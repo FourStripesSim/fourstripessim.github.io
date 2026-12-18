@@ -48,6 +48,134 @@
 <p class="lede-note">Installed copies update themselves: a new version downloads in the background and installs when you close Four Stripes, never during a check. After an update, the app shows what&rsquo;s new once.</p>
 
 <!-- changes:start -->
+<section class="release" id="v0-50-0">
+  <h2><span class="ver">0.50.0</span> A tidier, calmer app, and traffic in 3D</h2>
+  <p class="released"><time datetime="2026-12-19">19 Dec 2026</time></p>
+  <ul>
+    <li>Home is decluttered: your rank and aircraft, the next two things to do, your roster and the daily challenge. The duty list and recent flights live in the Logbook. The leaderboard folds down to one line until you open it.</li>
+    <li>The status bar uses short words that fit, like &quot;Not running&quot;, &quot;Load the iFly&quot; and &quot;Linked&quot;. Hover over one for the full story. It no longer shows your SimBrief ID.</li>
+    <li>The &quot;not connected&quot; notice stays off Home, where the status bar already says it. The sidebar only shows its lamps once the sim is connected, and the failures count is gone.</li>
+    <li>The landing trend charts no longer pile their labels up. They have a few round gridlines and a scale a landing lives on, and anything past it gets an arrow at the edge.</li>
+    <li>A touchdown that can’t have been one (a slew, a crash, the sim moving you, a landing on another runway) is left out of the charts and averages, and the chart says how many. Its landing exceedances no longer count towards &quot;What keeps coming up&quot;.</li>
+    <li>Traffic in 3D: zoomed in on the map, other aircraft are drawn as models at their type’s size, on the ground or at their height, and the flat icons fade out.</li>
+    <li>The ATC list on the map is tidier: frequencies in a column, the ATIS letter as a tag, and nothing overlapping.</li>
+  </ul>
+</section>
+
+<section class="release" id="v0-45-0">
+  <h2><span class="ver">0.45.0</span> Real 737 MAX flights on your roster</h2>
+  <p class="released"><time datetime="2026-12-19">19 Dec 2026</time></p>
+  <ul>
+    <li>Your roster is real flights now: the 737 MAX flights scheduled out of your base and back, with the real airline, flight number, callsign and times. For example TUI BY 4290 (TOM4UK) Birmingham to Palma at 06:05, and back at 09:20.</li>
+    <li>Each turn pairs a flight out with the same airline’s next flight back. You get earlies and lates, and never more than about nine hours of flying in a day.</li>
+    <li>Plan in SimBrief fills in the real airline, flight number and callsign, so you can fly it in the matching livery.</li>
+    <li>Where no MAX flies from your base, or the real flights can’t be read, the roster is made up as before, and it says why. You can also choose made-up flights when you set your base.</li>
+    <li>The real flights come from AeroDataBox through the Four Stripes server. They’re read once per base each week and need an activated licence.</li>
+  </ul>
+</section>
+
+<section class="release" id="v0-44-0">
+  <h2><span class="ver">0.44.0</span> Flight data on every flight, a roster, and landing clips</h2>
+  <p class="released"><time datetime="2026-12-19">19 Dec 2026</time></p>
+  <ul>
+    <li>Flight data monitoring on every flight you fly outside the checks, the way an airline’s FDM team does it. Recording starts when you first move and stops when you’re parked. Then the flight is read for exceedances from taxi out to taxi in: fast taxiing, tail strike pitch, flap and gear overspeeds, VMO, steep bank, high sink rates, the stable approach gates and the landing.</li>
+    <li>Each flight gets a report in the logbook, graded 1 to 3 as airlines grade them. It shows the altitude profile with every event marked, the glidepath and speed charts, and a 3D replay.</li>
+    <li>Your roster: choose a base (and an airline code if you like) and you get a week of line flying from it. That means real airports in a 737-8’s range, out and back, earlies then lates, with four or five days on. It’s on Home as a week bar over the strip rack.</li>
+    <li>Every rostered sector plans in SimBrief with one click. When you fly it from the right airport to the right one, it’s ticked off with its flight data.</li>
+    <li>Rostered sectors count as line flying for the career: hours, airports, landings and touchdowns in the zone. One sector a week is a Line Check. When an OPC is due, the roster gives you a sim day for it.</li>
+    <li>Film the landing: from any replay with a touchdown, the app films about 30 seconds off the 3D map. You get the last of the approach from behind, the touchdown from beside the runway and the rollout, with IAS, V/S and altitude along the bottom, a stamp at touchdown and the score at the end. The clip is saved as a video in Documents\Four Stripes\Clips, ready to share.</li>
+  </ul>
+</section>
+
+<section class="release" id="v0-43-0">
+  <h2><span class="ver">0.43.0</span> A flight deck, not a web app</h2>
+  <p class="released"><time datetime="2026-12-18">18 Dec 2026</time></p>
+  <ul>
+    <li>New lettering all through: Overpass, from Highway Gothic (the lettering of American roads and airfields), with Overpass Mono for the numbers. It comes with the app.</li>
+    <li>Page titles are placards now, in capitals: LINE CHECK, SIM CHECK, LOGBOOK.</li>
+    <li>Each check opens as a training record: the form header, then what it takes, what it counts for and what it needs in boxes.</li>
+    <li>States are annunciators, like the overhead panel: amber WAITING FOR THE AIRCRAFT ON THE GROUND, green READY TO BRIEF.</li>
+    <li>The sidebar is labelled with panel codes (L/C, OPC, T/O, APP, QRH, LOG) instead of icons, lit gold on the page you’re on. The top bar is words only.</li>
+    <li>The logbook page is ruled like a pilot’s logbook, with its columns headed.</li>
+    <li>The photos share one warm duotone grade, so they read as one set.</li>
+  </ul>
+</section>
+
+<section class="release" id="v0-42-0">
+  <h2><span class="ver">0.42.0</span> The new look, everywhere</h2>
+  <p class="released"><time datetime="2026-12-18">18 Dec 2026</time></p>
+  <ul>
+    <li>Every page now has the new look. Each opens with a gold-edged panel and its title as a placard.</li>
+    <li>Career opens like Home: your rank in big letters over the engine, with what’s left for the next one beside it. Its numbers are readouts.</li>
+    <li>The debrief reads like a signed-off check form: the stamped result, the numbers as readouts, and the examiner’s remarks set off in gold.</li>
+    <li>Every switch, tab, filter and button is square, with a gold underline or edge on the one chosen. No more pills.</li>
+    <li>The map’s buttons, tooltips, toasts and dialogs match. The Reduce transparency setting has gone: there’s no glass left to reduce.</li>
+  </ul>
+</section>
+
+<section class="release" id="v0-41-0">
+  <h2><span class="ver">0.41.0</span> One map: the 3D map</h2>
+  <p class="released"><time datetime="2026-12-18">18 Dec 2026</time></p>
+  <ul>
+    <li>The 3D map is now the only map. The classic one is gone, and so is its button.</li>
+    <li>Every layer is on it: VORs and NDBs, METAR weather by flight category with the wind, SIGMETs by hazard, satellite clouds, VATSIM controllers at their airports, airports with your route’s highlighted, towns and cities, the night side of the Earth, and range rings round you.</li>
+    <li>Point at traffic, a pin, a METAR, a navaid, an airport or a SIGMET for its details, as before. Click traffic for its flight plan; click a pin to take the replay there.</li>
+    <li>Shift-drag to measure a distance and bearing.</li>
+    <li>Whole route, showing an airport, and opening a replay all move the 3D map; the weather loads for whatever’s on screen.</li>
+  </ul>
+</section>
+
+<section class="release" id="v0-40-1">
+  <h2><span class="ver">0.40.1</span> More life in the new look</h2>
+  <p class="released"><time datetime="2026-12-18">18 Dec 2026</time></p>
+  <ul>
+    <li>Results are stamped now, like a check signed off: PASS in green, PASS WITH DEBRIEF POINTS in gold, NOT YET TO STANDARD in red.</li>
+    <li>Your last flight sits in the corner of the banner, stamped, and opens its debrief.</li>
+    <li>The logbook and Recently are dark strips with a colour band for each kind of check, and slide a little when you point at them.</li>
+    <li>Today’s duty shows gold while it’s waiting and green when it’s done. The daily leaderboard shows the top five and you.</li>
+    <li>Your rank and its progress bar settle in when Home opens (not if Windows asks for less motion).</li>
+  </ul>
+</section>
+
+<section class="release" id="v0-40-0">
+  <h2><span class="ver">0.40.0</span> A new look: the strip rack</h2>
+  <p class="released"><time datetime="2026-12-18">18 Dec 2026</time></p>
+  <ul>
+    <li>A new look all through the app: a dark navy ground, thin lines, square corners and one gold for what matters. No more frosted glass or sky photo.</li>
+    <li>Home opens on your rank: the stripes you’ve earned, your rank in big letters over a 737 MAX engine, your progress to the next one, and your headline numbers. Your aircraft’s status runs along the bottom.</li>
+    <li>What to do next is a rack of flight progress strips, the way ATC stacks them: the next one pulled out in buff with its button, what comes after in blue, anything due or overdue in pink.</li>
+    <li>Today’s duty is three strips side by side; the daily challenge and your recent flights match.</li>
+    <li>The sidebar is grouped into Practice, Checks, and Study and records, with a gold bar on where you are; the top bar underlines the page you’re on.</li>
+  </ul>
+</section>
+
+<section class="release" id="v0-39-0">
+  <h2><span class="ver">0.39.0</span> The new 3D map: approaches, lights and cameras</h2>
+  <p class="released"><time datetime="2026-12-18">18 Dec 2026</time></p>
+  <ul>
+    <li>The new 3D map now works on every PC with it installed: MapLibre 6 is loaded the way it ships, and its worker is started from inside the app.</li>
+    <li>Your aircraft is built in 3D at its real size: fuselage, wings, engines, tailplane and a gold fin. Zoom out and it becomes an arrow again.</li>
+    <li>Your track flies as a ribbon at its real height, coloured by altitude, with a see-through curtain down to the ground, on the hills as well as the flat.</li>
+    <li>Approaches in 3D: gates down the 3° path every mile, beads along the path itself, the touchdown zone on the runway, and the PAPI beside it lit as you see it from the aircraft.</li>
+    <li>Pins stand up from the ground to the point on the track where something happened; your touchdown is ringed on the runway with how far in and how far off the centreline.</li>
+    <li>The ghost of your best landing flies beside you in 3D, live and in replays.</li>
+    <li>At night: approach lights, runway edge and centreline lights, green thresholds, red ends, and the taxiway centrelines turn into green lights. The sky darkens with the real time, or the replay’s.</li>
+    <li>Chase, Tower and Orbit on the new map: the scroll wheel moves you closer or further. Whole route, 3D and North up work on it too.</li>
+    <li>Runways stand out more, with their edges marked. The loading details moved behind a Status button.</li>
+  </ul>
+</section>
+
+<section class="release" id="v0-38-0">
+  <h2><span class="ver">0.38.0</span> The new 3D map (first look)</h2>
+  <p class="released"><time datetime="2026-12-18">18 Dec 2026</time></p>
+  <ul>
+    <li>A new map, drawn on your graphics card: real hills and mountains, a sky, and the whole globe when you zoom right out.</li>
+    <li>Airports in chart detail as you zoom in: aprons, runways with their numbers and centrelines, taxiways with yellow centrelines and their letters, gates, and the terminal buildings standing up in 3D.</li>
+    <li>Your route, your track coloured by altitude with its curtain down to the ground, VATSIM traffic, and your aircraft at its real size and height. Replays play on it too.</li>
+    <li>Switch back to the classic map any time with Classic map on the map’s tools. The camera views, the approach path, PAPI and the ghost are still on the classic map for now; they’re moving over next.</li>
+  </ul>
+</section>
+
 <section class="release" id="v0-37-0">
   <h2><span class="ver">0.37.0</span> Daily leaderboard</h2>
   <p class="released"><time datetime="2026-12-13">13 Dec 2026</time></p>
